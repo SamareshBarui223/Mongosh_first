@@ -1,0 +1,24 @@
+
+1796360473113:::1 GET: /api/users
+
+1796360656157:::1 GET: /users
+
+1796360804549:::1 GET: /api/users
+
+1796360819134:::1 POST: /api/users
+
+1796360893138:::1 GET: /api/users
+
+1796360921911:::1 POST: /api/users
+
+1796360928569:::1 POST: /api/users
+
+1796360933703:::1 GET: /api/users
+
+1796360988324:::1 GET: /api/users/6b124ae0c4e960c47a3d182a
+
+1796360995042:::1 DELETE: /api/users/6b124ae0c4e960c47a3d182a
+
+1796361102349:::1 POST: /api/users
+
+1796361120141:::1 GET: /api/users
